@@ -23,7 +23,7 @@ Material UI:-	For UI design
 ⚙️ Installation & Setup
 
 1️⃣ Clone the Repository
-git clone https://github.com/Sakshi149/todo-list-app.git
+git clone https://github.com/Shraddha456-code/todo-list-app.git
 cd ToDo-List
 
 2️⃣ Install Dependencies
